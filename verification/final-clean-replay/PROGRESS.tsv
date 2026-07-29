@@ -1,0 +1,6 @@
+2026-07-28T11:55:08.725545-07:00	archive=C:\Users\poin\Documents\Codex\2026-07-27\neighborly-boxes-n-2-8-closure\outputs\neighborly_boxes_closure_gate_packet.zip
+2026-07-28T11:55:31.704578-07:00	archive_sha256=88f5295a1a1936ab4ef9a2b9e73c19ed385a8b1ada75f3530b51352b5862ad48 archive_bytes=6901252467
+2026-07-28T11:57:42.929618-07:00	EXTRACT PASS members=8370 wall_seconds=131.224
+2026-07-28T11:57:42.931288-07:00	START manifest_only: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\poin\Documents\Codex\2026-07-27\neighborly-boxes-n-2-8-closure\work\final_clean_unpack_20260728_1155\replay.ps1 -ManifestOnly
+2026-07-28T12:02:47.291265-07:00	END manifest_only: status=PASS returncode=0 wall_seconds=304.312
+2026-07-28T12:02:47.559062-07:00	OVERALL PASS result_sha256=5b44590190cc48f2f9bd13b807051c6030c463e0c580efc6dd82630a040ea59e

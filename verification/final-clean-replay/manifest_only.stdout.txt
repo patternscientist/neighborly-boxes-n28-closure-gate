@@ -1,0 +1,5 @@
+== packet manifest ==
+PASS packet manifest entries=8369
+== candidate-to-final mathematical payload identity ==
+PAYLOAD_IDENTITY_PASS files=8334 candidate_manifest_sha256=18faf8c64410b515b0debe50f6e4b4ad489af41e3dc62cc093b331ad93b7103d
+ARTIFACT_ONLY_REPLAY_PASS manifest-only

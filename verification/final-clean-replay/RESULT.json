@@ -1,0 +1,36 @@
+{
+  "archive": "C:\\Users\\poin\\Documents\\Codex\\2026-07-27\\neighborly-boxes-n-2-8-closure\\outputs\\neighborly_boxes_closure_gate_packet.zip",
+  "archive_bytes": 6901252467,
+  "archive_sha256": "88f5295a1a1936ab4ef9a2b9e73c19ed385a8b1ada75f3530b51352b5862ad48",
+  "clean_unpack_directory": "C:\\Users\\poin\\Documents\\Codex\\2026-07-27\\neighborly-boxes-n-2-8-closure\\work\\final_clean_unpack_20260728_1155",
+  "extract_and_crc_wall_seconds": 131.22362020000583,
+  "overall": "PASS",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "recorded_at": "2026-07-28T12:02:47.292687-07:00",
+  "replays": [
+    {
+      "command": [
+        "powershell",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\poin\\Documents\\Codex\\2026-07-27\\neighborly-boxes-n-2-8-closure\\work\\final_clean_unpack_20260728_1155\\replay.ps1",
+        "-ManifestOnly"
+      ],
+      "cwd": "C:\\Users\\poin\\Documents\\Codex\\2026-07-27\\neighborly-boxes-n-2-8-closure\\work\\final_clean_unpack_20260728_1155",
+      "label": "manifest_only",
+      "returncode": 0,
+      "status": "PASS",
+      "stderr_file": "manifest_only.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "manifest_only.stdout.txt",
+      "stdout_sha256": "37cca78dcead3d9bb8b8533b9a37ae52ec432cc512562f5064e9bbabc0463b59",
+      "timeout_seconds": 3600,
+      "wall_seconds": 304.3122908999794
+    }
+  ],
+  "schema": "neighborly-boxes-candidate-replay-v1",
+  "zip_members": 8370
+}
